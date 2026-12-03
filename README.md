@@ -16,7 +16,7 @@ I build AI and cloud systems and then test carefully whether they actually work.
 
 ### ⭐ Featured work
 
-- **LLM agent that runs zero-knowledge proof systems** · *Research, first author, with Dr. Paritosh Ramanan, accepted at IEEE BigData 2026* · [Demo (1:55)](https://youtu.be/AQkmil7ZKEE) · [Paper](https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs/blob/main/manuscript/Natural-Language-ZK-Verification-via-Skeptical-MCP-Tools.pdf) · [Code & data](https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs)
+- **LLM agent that runs zero-knowledge proof systems** · *Research, first author, with Dr. Paritosh Ramanan, accepted at IEEE BigData 2026* · [Demo (1:55)](https://youtu.be/AQkmil7ZKEE) · [Paper](https://arxiv.org/abs/2611.36609) · [Code & data](https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs)
   An LLM agent that lets people request, check, download, and verify zkSNARK proofs in plain language, using 8 custom MCP tools (LangGraph, FastMCP, Flask, Redis, PostgreSQL, Docker). My *skeptical tools* design, 20 server-side design decisions about what the model sends, raised task completion by about **23 points** on each of three open-weight model families (Qwen 3 32B: **70% → 93%**), across 6,000+ query runs. I also contributed new APIs and a verification bug fix that are now merged into the [CoSMeTIC](https://github.com/disys-lab/cosmetic) zkSNARK framework.
 
 - **FilingCheck: an LLM agent for SEC 10-K filings, with server-side checks on its tool calls** · *Independent project, v1.0 (Nov 2026)* · [Live demo](https://filingcheck.vercel.app) · [Code](https://github.com/nazrulhuda/filingcheck) · [Full report](https://github.com/nazrulhuda/filingcheck/blob/v1.0/eval/results/2026-11-14_final_report.md)
